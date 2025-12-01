@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>เที่ยวชุมพร — ไกด์ท่องเที่ยว</title>
+  <style>
+    :root{--accent:#0ea5a4;--dark:#073642}
+    *{box-sizing:border-box}
+    body{font-family:Inter,system-ui,Arial,sans-serif;margin:0;background:#f7fbfb;color:#042026}
+    header{background:linear-gradient(90deg,var(--accent),#38bdf8);color:white;padding:40px 20px;text-align:center}
+    header h1{margin:0;font-size:clamp(20px,4vw,34px)}
+    .lead{max-width:900px;margin:12px auto 0;font-size:16px;opacity:.95}
+    .container{max-width:1100px;margin:24px auto;padding:0 20px}
+    .grid{display:grid;grid-template-columns:1fr 350px;gap:24px}
+    .card{background:white;border-radius:12px;padding:18px;box-shadow:0 6px 18px rgba(2,6,23,0.08)}
+    .hero-img{width:100%;height:320px;object-fit:cover;border-radius:10px}
+    h2{color:var(--dark);margin-top:6px}
+    ul{padding-left:1.1rem}
+    .attraction{display:flex;gap:12px;margin-bottom:16px}
+    .attraction img{width:180px;height:120px;object-fit:cover;border-radius:8px}
+    .meta{font-size:13px;color:#345}
+    .itinerary{display:flex;flex-direction:column;gap:8px}
+    footer{margin-top:30px;padding:20px;text-align:center;color:#666}
+    @media(max-width:900px){.grid{grid-template-columns:1fr}.lead{padding:0 12px}}
+    .btn{display:inline-block;padding:8px 12px;border-radius:8px;background:var(--accent);color:white;text-decoration:none}
+    .map{width:100%;height:260px;border-radius:10px;background:linear-gradient(180deg,#e6f7f7,#fff)}
+    .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+    .gallery img{width:100%;height:100px;object-fit:cover;border-radius:8px}
+  </style>
+</head>
+<body>
+  <header>
+    <h1>เที่ยวชุมพร — ไกด์ท่องเที่ยว</h1>
+    <p class="lead">รวมที่เที่ยว วิธีการเดินทาง กิจกรรม แผนเที่ยว 1–3 วัน และเคล็ดลับท้องถิ่นของจังหวัดชุมพร</p>
+  </header>
+
+  <main class="container">
+    <div class="grid">
+      <section class="card">
+        <img class="hero-img" src="https://www.phephatiew.com/wp-content/uploads/2019/05/3.batch_DJI_0140-1024x683.jpg">
+
+        <h2>ทำไมต้องมาเที่ยวชุมพร?</h2>
+        <p>เมืองชุมพรนั้นเป็นจังหวัดที่มีแหล่งท่องเที่ยวที่น่าสนใจหลายแห่ง แต่ด้วยตำแหน่งที่เป็น “ประตู” สู่ภาคใต้ จึงทำให้หลายคนมองข้ามจังหวัดนี้ไป อย่างไรก็ตามแหล่งท่องเที่ยวชุมพร นับว่าคุ้มค่าต่อการเข้ามาเยี่ยมชมอย่างมากเลยทีเดียว</p>
+
+        <h2>ไฮไลต์ (Top attractions)</h2>
+        <div class="attraction">
+          <img src="https://i2.wp.com/ngthai.com/app/uploads/2019/02/%E0%B8%8A%E0%B8%B8%E0%B8%A1%E0%B8%9E%E0%B8%A3-1.jpg">
+          <div>
+            <strong>อุทยานแห่งชาติหมู่เกาะชุมพร</strong>
+            <div class="meta">เกาะหลายสิบเกาะ ดำน้ำตื้นและดำน้ำลึก ดูปะการัง</div>
+            <p>หมู่เกาะที่มีแหล่งดำน้ำคุณภาพ เช่น เกาะง่าม เกาะลังกาจิว และเกาะอื่น ๆ ที่เหมาะสำหรับทริปดำน้ำแบบวันเดียวหรือค้างคืนบนเรือ</p>
+          </div>
+        </div>
+
+        <div class="attraction">
+          <img src="https://s.isanook.com/tr/0/ud/282/1410333/7.jpg?ip/resize/w728/q80/jpg">
+          <div>
+            <strong>หาดทุ่งวัวแล่น</strong>
+            <div class="meta">หาดทรายยาว น้ำใส เหมาะเล่นน้ำ พักผ่อน</div>
+            <p>หาดทรายยาวเหมาะพักผ่อน มีร้านอาหารและที่พักหลายราคา เป็นฐานที่สะดวกสำหรับออกเรือไปเกาะต่าง ๆ</p>
+          </div>
+        </div>
+
+        <div class="attraction">
+          <img src="https://img.wongnai.com/p/1920x0/2019/05/06/2ea836ee32f341e7b303fbf0a336ae3c.jpg">
+          <div>
+            <strong>จุดชมวิวเขามัทรี</strong>
+            <div class="meta">ชมวิวเมืองปากน้ำและอ่าว ช่วงพระอาทิตย์ขึ้นสวย</div>
+            <p>จุดยอดนิยมขึ้นชื่อเรื่องวิวพานอรามาของอ่าวชุมพร เหมาะกับการมาเช้าหรือเย็นเพื่อรับบรรยากาศ</p>
+          </div>
+        </div>
+
+        <div class="attraction">
+          <img src="https://thamtiti.wordpress.com/wp-content/uploads/2016/02/105.jpg" alt="น้ำตกกะเปาะ">
+          <div>
+            <strong>น้ำตกกะเปาะ และ ป่าต้นน้ำพะโต๊ะ</strong>
+            <div class="meta">แหล่งน้ำและป่า เดินป่า ล่องแพ</div>
+            <p>เหมาะสำหรับคนชอบป่าและแม่น้ำ มีเส้นทางเดินป่า แพท่องเที่ยว และบรรยากาศที่ร่มรื่น</p>
+          </div>
+        </div>
+
+        <h2>กิจกรรมแนะนำ</h2>
+        <ul>
+          <li>ดำน้ำดูปะการังและดำน้ำลึก (เกาะง่าม เกาะลังกาจิว)</li>
+          <li>เล่นน้ำ-พักผ่อนที่หาดทุ่งวัวแล่นและหาดทรายรี</li>
+          <li>ขึ้นจุดชมวิวเขามัทรี ดูพระอาทิตย์ขึ้น/ตก</li>
+          <li>ล่องแพและสำรวจน้ำตกในอำเภอพะโต๊ะ</li>
+          <li>ชิมอาหารทะเลท้องถิ่นที่ตลาดริมทะเลและตลาดสดกลางคืน</li>
+        </ul>
+
+        <h2>แผนการเที่ยวตัวอย่าง</h2>
+        <div class="itinerary">
+          <strong>1 วัน (สายทะเล)</strong>
+          <p>เช้า: ออกเรือไปดำน้ำเกาะง่าม/เกาะลังกาจิว — บ่าย: กลับพักผ่อนที่หาดทุ่งวัวแล่น — เย็น: ตลาดกลางคืน</p>
+
+          <strong>2 วัน 1 คืน (ทะเล + เขา)</strong>
+          <p>วัน 1: ดำน้ำและพักผ่อนชายหาด — ค้างคืนที่รีสอร์ทริมหาด
+          วัน 2: ขึ้นเขามัทรี ชมวิว เยือนอนุสรณ์สถานกรมหลวงชุมพร</p>
+
+          <strong>3 วัน (ผจญภัย)</strong>
+          <p>วันที่ 1: เกาะและดำน้ำ วันที่ 2: ล่องแพน้ำตกกะเปาะและเดินป่า วันที่ 3: ชมวิถีชุมพรในเมืองและพักผ่อน</p>
+        </div>
+
+        <h2>เคล็ดลับการเดินทาง & ข้อมูลสำคัญ</h2>
+        <ul>
+          <li><strong>การเดินทาง</strong>: เดินทางจากกรุงเทพฯ โดยรถไฟ/รถทัวร์/รถยนต์ ใช้เวลาประมาณ 6–8 ชั่วโมง หรือบินสู่สนามบินชุมพรแล้วต่อรถไปตัวเมือง</li>
+          <li><strong>ฤดูกาลที่เหมาะสม</strong>: พฤศจิกายน–เมษายน เป็นช่วงท่องเที่ยวที่ทะเลสงบที่สุด (ควรเช็กสภาพอากาศก่อนเดินทาง)</li>
+          <li><strong>ข้อควรระวัง</strong>: สำรองทริปดำน้ำกับผู้ประกอบการที่มีใบอนุญาต ตรวจสภาพอุปกรณ์ก่อนขึ้นเรือ</li>
+          <li><strong>เงิน & การชำระ</strong>: พกเงินสดเล็กน้อยสำหรับร้านท้องถิ่น บางร้านอาจไม่รับบัตรเครดิต</li>
+        </ul>
+
+      </section>
+
+      <aside>
+        <div class="card">
+          <h3>แผนที่ & ติดต่อสำคัญ</h3>
+          <div class="map" aria-hidden="true"><iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d982.3288810489043!2d99.06760463155595!3d9.99077410784352!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x305670e568aafecf%3A0x843fb6a3a6dfffa8!2z4Lin4Li04LiX4Lii4Liy4Lil4Lix4Lii4LmA4LiX4LiE4LmC4LiZ4LmC4Lil4Lii4Li14LiK4Li44Lih4Lie4Lij4Lia4Lij4Li04Lir4Liy4Lij4LiY4Li44Lij4LiB4Li04LiI!5e0!3m2!1sth!2sth!4v1764609266767!5m2!1sth!2sth" width="310" height="245" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
+          <p class="meta">ท่าเรือหลัก: ท่าเรือปากน้ำชุมพร — สนามบิน: ท่าอากาศยานชุมพร (CJM)</p>
+          <a class="btn" href="#itinerary">ดูแผนที่</a>
+        </div>
+
+        <div class="card" style="margin-top:16px">
+          <h3>แกลเลอรี</h3>
+          <div class="gallery">
+            <img src="https://picsum.photos/seed/c1/400/300" alt="">
+            <img src="https://picsum.photos/seed/c2/400/300" alt="">
+            <img src="https://picsum.photos/seed/c3/400/300" alt="">
+          </div>
+          <p style="margin-top:8px;font-size:13px;color:#445">ภาพตัวอย่าง</p>
+        </div>
+
+        <div class="card" style="margin-top:16px">
+          <h3>ข้อมูลการจอง & ที่พัก</h3>
+          <p>มีที่พักหลากหลายตั้งแต่เกสต์เฮาส์ราคาประหยัดไปจนรีสอร์ทริมทะเล แนะนำจองล่วงหน้าในช่วงวันหยุดยาว</p>
+        </div>
+      </aside>
+    </div>
+
+    <section style="margin-top:18px">
+      <div class="card">
+        <h2 id="itinerary">คำแนะนำเพิ่มเติมสำหรับนักท่องเที่ยว</h2>
+        <ul>
+          <li>เคารพชุมชนท้องถิ่นและรักษาความสะอาดชายหาด — ไม่ทิ้งขยะลงทะเลหรือบนเกาะ</li>
+          <li>หากไปดำน้ำลึก ควรดูแลเวลาขึ้น-ลงและพักให้ร่างกายปรับสมดุล</li>
+          <li>สำหรับการปีนเขาหรือเดินป่า เตรียมรองเท้าและน้ำดื่มเพียงพอ</li>
+        </ul>
+      </div>
+    </section>
+
+  </main>
+</body>
+</html>
