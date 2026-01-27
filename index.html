@@ -27,6 +27,31 @@
     .map{width:100%;height:260px;border-radius:10px;background:linear-gradient(180deg,#e6f7f7,#fff)}
     .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
     .gallery img{width:100%;height:100px;object-fit:cover;border-radius:8px}
+        .menu{
+  display:flex;
+  justify-content:center;
+  gap:14px;
+  margin-top:-24px;
+  margin-bottom:24px;
+}
+
+.menu-btn{
+  background:white;
+  color:#0ea5a4;
+  padding:12px 20px;
+  border-radius:999px;
+  text-decoration:none;
+  font-weight:600;
+  box-shadow:0 8px 20px rgba(0,0,0,.15);
+  transition:.2s;
+}
+
+.menu-btn:hover{
+  transform:translateY(-2px);
+  background:#0ea5a4;
+  color:white;
+}
+
   </style>
 </head>
 <body>
@@ -34,6 +59,11 @@
     <h1>เที่ยวชุมพร — ไกด์ท่องเที่ยว</h1>
     <p class="lead">รวมที่เที่ยว วิธีการเดินทาง กิจกรรม แผนเที่ยว 1–3 วัน และเคล็ดลับท้องถิ่นของจังหวัดชุมพร</p>
   </header>
+     <nav class="menu">
+      <a href="about.html" class="menu-btn">🏛 เกี่ยวกับจังหวัด</a>
+      <a href="services.html" class="menu-btn">🧭 บริการท่องเที่ยว</a>
+        </nav>
+
 
   <main class="container">
     <div class="grid">
@@ -129,7 +159,6 @@
           </div>
           <p style="margin-top:8px;font-size:13px;color:#445">ภาพตัวอย่าง</p>
         </div>
-
         <div class="card" style="margin-top:16px">
           <h3>ข้อมูลการจอง & ที่พัก</h3>
           <p>มีที่พักหลากหลายตั้งแต่เกสต์เฮาส์ราคาประหยัดไปจนรีสอร์ทริมทะเล แนะนำจองล่วงหน้าในช่วงวันหยุดยาว</p>
